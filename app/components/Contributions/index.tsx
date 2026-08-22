@@ -2,6 +2,7 @@ import { ContributionYears, GithubUsername } from "@/data/about";
 import type { GithubStats } from "@/lib/github";
 import { OpenInNewWindowIcon } from "@radix-ui/react-icons";
 import Link from "next/link";
+import CalendarBoundary from "./CalendarBoundary";
 import GitHubCalendar from "react-github-calendar";
 import HoverAnimContainer from "../HoverAnimContainer";
 const formatCount = (n: number) =>
