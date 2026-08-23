@@ -12,7 +12,7 @@ Add/change/delete data:
 Usage Example:
 <Hero />
 
-Author: github.com/iamsrikanthnani
+
 */
 
 "use client";

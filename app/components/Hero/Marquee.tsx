@@ -4,7 +4,7 @@ Marquee
   and simply flips direction based on the scroll direction (the original feel).
   Seamless infinite loop.
 
-Author: github.com/iamsrikanthnani
+
 */
 "use client";
 import { useRef } from "react";

@@ -1,16 +1,3 @@
-/*
-Skills Component
-- This component represents the skills section of the application.
-
-Add/change/delete skills:
-==> data/skills.ts
-
-Usage Example:
-<Skills />
-
-Author: github.com/iamsrikanthnani
-*/
-
 import { SkillsList } from "@/data";
 import HoverAnimContainer from "../HoverAnimContainer";
 

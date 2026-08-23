@@ -16,7 +16,7 @@ Add/change/delete products:
 Usage Example:
 <Products />
 
-Author: github.com/iamsrikanthnani
+
 */
 
 "use client";

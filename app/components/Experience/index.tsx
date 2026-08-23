@@ -11,7 +11,7 @@ Add/change/delete data:
 Usage Example:
 <Experience />
 
-Author: github.com/iamsrikanthnani
+
 */
 "use client";
 import { ExperienceList } from "@/data";

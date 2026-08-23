@@ -16,7 +16,7 @@ Add/change/delete projects:
 Usage Example:
 <Projects />
 
-Author: github.com/iamsrikanthnani
+
 */
 
 "use client";

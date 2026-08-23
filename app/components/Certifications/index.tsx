@@ -1,66 +1,76 @@
-/*
-Certifications Component
-- This component represents the certifications section of the application.
-
-Add/change/delete data:
-==> data/certifications.ts
-
-Usage Example:
-<Certifications />
-
-*/
 "use client";
-import { CertificationsList } from "@/data";
-import HoverAnimContainer from "../HoverAnimContainer";
+import { useRef } from "react";
+import { motion, useTransform, useScroll } from "framer-motion";
+import {
+  CertificationsDescription,
+  CertificationsEndText,
+  CertificationsList,
+  CertificationsTitle,
+} from "@/data";
+import Card from "./Card";
 
 const Certifications = () => {
+  const targetRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: targetRef,
+  });
+
+  const x = useTransform(scrollYProgress, [0, 1], ["1%", "-88%"]);
+
   return (
-    <div className="flex flex-col items-center about-main w-screen bg-black px-8 sm:px-8 lg:px-36 py-16">
-      <h2 className="place-self-start text-md sm:text-md lg:text-2xl bg-clip-text text-transparent bg-gradient-to-b from-green-400 to-blue-500 pointer-events-none pb-4">
-        Certifications👇
-      </h2>
+    <div id="certifications" className="w-screen">
+      {/* desktop view */}
+      <section
+        ref={targetRef}
+        className="hidden md:block lg:block relative h-[300vh] bg-[#020202]"
+      >
+        <div className="sticky top-0 flex h-screen items-center overflow-hidden">
+          <motion.div style={{ x }} className="flex gap-8 items-center">
+            <div className="w-[500px] pl-[3rem]">
+              <h2 className="text-left font-bold text-5xl sm:text-5xl lg:text-5xl bg-clip-text text-transparent bg-gradient-to-b from-green-400 to-blue-500 pointer-events-none">
+                {CertificationsTitle}
+              </h2>
 
-      {CertificationsList.map((item, index) => (
-        <div className="w-full" key={`certification-${index}`}>
-          <HoverAnimContainer>
-            <div className="flex flex-col gap-4 py-8 sm:py-8 md:py-10 px-4 sm:px-8 md:px-16 sm:flex-row sm:items-start sm:justify-between">
-              <div className="flex flex-col gap-2 max-w-2xl">
-                <p className="text-xl sm:text-2xl lg:text-3xl font-bold text-white">
-                  {item?.role}
-                </p>
-                <p className="text-md sm:text-lg lg:text-xl bg-clip-text text-transparent bg-gradient-to-r from-green-400 to-blue-500 pointer-events-none">
-                  {item?.company}
-                  <span className="text-neutral-500"> · {item?.type}</span>
-                </p>
-                {item?.highlights && item.highlights.length > 0 && (
-                  <ul className="mt-2 flex flex-col gap-1.5 list-disc list-inside">
-                    {item.highlights.map((point, i) => (
-                      <li
-                        key={i}
-                        className="text-sm sm:text-base text-neutral-400"
-                      >
-                        {point}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-
-              <div className="flex flex-col sm:items-end gap-1 shrink-0">
-                <p className="text-sm sm:text-base lg:text-lg text-neutral-300">
-                  {item?.exp}
-                </p>
-                {item?.location && (
-                  <p className="text-sm sm:text-base text-neutral-500">
-                    {item.location}
-                  </p>
-                )}
-              </div>
+              <p className="text-white opacity-50 w-[400px] mt-3">
+                {CertificationsDescription}
+              </p>
             </div>
-            <hr className="border-t-[rgba(255,255,255,0.15)]" />
-          </HoverAnimContainer>
+            {CertificationsList.map((card: any, index: number) => {
+              return <Card card={card} key={card.name} index={index} />;
+            })}
+            <p
+              className="font-bold text-4xl sm:text-5xl lg:text-4xl bg-clip-text text-transparent bg-gradient-to-b from-green-400 to-blue-500 pointer-events-none pl-16"
+              style={{ textAlign: "center", width: "500px" }}
+            >
+              {CertificationsEndText}
+            </p>
+          </motion.div>
+          <div className="absolute bottom-24 right-0 text-md bg-clip-text text-transparent bg-gradient-to-b from-green-400 to-blue-500 pointer-events-none text-center left-0">
+            Keep scrolling 👇
+          </div>
         </div>
-      ))}
+      </section>
+
+      {/* mobile view */}
+      <section className="block pt-8 h-auto sm:block md:hidden lg:hidden relative bg-[#141516]">
+        <h2 className="font-bold pl-4 text-3xl sm:text-4xl lg:text-5xl bg-clip-text text-transparent bg-gradient-to-b from-green-400 to-blue-500 pointer-events-none">
+          {CertificationsTitle}
+        </h2>
+        <p className="text-white opacity-50 mt-3 pl-4">
+          {CertificationsDescription}
+        </p>
+        <div className="flex flex-col items-center m-4 sm:m-4">
+          {CertificationsList.map((card: any, index: number) => {
+            return <Card card={card} key={card.name} index={index} />;
+          })}
+          <p
+            className="font-bold text-3xl sm:text-3xl lg:text-4xl bg-clip-text text-transparent bg-gradient-to-b from-green-400 to-blue-500 pointer-events-none pb-16 pt-8"
+            style={{ textAlign: "center", width: "300px" }}
+          >
+            {CertificationsEndText}
+          </p>
+        </div>
+      </section>
     </div>
   );
 };
