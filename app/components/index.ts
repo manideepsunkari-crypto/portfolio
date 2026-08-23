@@ -5,6 +5,8 @@ import Skills from "./Skills";
 import Projects from "./Projects";
 import Contact from "./Contact";
 import Experience from "./Experience";
+import Certifications from "./Certifications";
+import Education from "./Education";
 import SocialLinks from "./SocialLinks";
 import HoverAnimContainer from "./HoverAnimContainer";
 import Cursor from "./Cursor";
@@ -24,5 +26,7 @@ export {
   SocialLinks,
   Cursor,
   Experience,
+  Certifications,
+  Education,
   Footer,
 };

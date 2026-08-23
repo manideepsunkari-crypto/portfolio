@@ -8,6 +8,8 @@ import {
   SocialLinks,
   Cursor,
   Experience,
+  Certifications,
+  Education,
   Contributions,
   Footer,
 } from "@/components";
@@ -29,8 +31,12 @@ export default async function Home() {
       {/* Contributions section */}
       <Contributions stats={stats} />
 
-      {/* Education section */}
+      {/* Experience section */}
       <Experience />
+      {/* Certifications section */}
+      <Certifications />
+      {/* Education section */}
+      <Education />
 
       {/* Projects section */}
       <Projects starsByRepo={stats.starsByRepo} />

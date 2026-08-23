@@ -5,11 +5,9 @@ Footer Component
 Add/change/delete contact:
 ==> data/contact.ts
 
-Author: github.com/manideepsunkari-crypto
 */
 import Link from "next/link";
 import {
-  CodeIcon,
   EnvelopeClosedIcon,
   GitHubLogoIcon,
   LinkedInLogoIcon,
@@ -22,12 +20,8 @@ import { SocialLinks } from "@/data";
 const getSocialIcon = (url: string) => {
   const cls = "w-8 h-8";
   switch (true) {
-    // Order matters: email + source-repo URLs both contain "srikanthnani.com",
-    // so check mailto first, then the site repo, then the github profile.
     case url.startsWith("mailto:"):
       return <EnvelopeClosedIcon color="#fff" className={cls} />;
-    case url.includes("srikanthnani.com"):
-      return <CodeIcon color="#fff" className={cls} />;
     case url.includes("x.com"):
       return <XIcon color="#fff" className={cls} />;
     case url.includes("github"):
@@ -53,9 +47,9 @@ const Footer = () => {
             Manideep Sunkari
           </p>
           <p className="text-neutral-400 text-sm">
-            Looking For Internship / Job.
+            Program until it programs you.
           </p>
-          <p className="text-neutral-500 text-sm">📍 Hyderabad, India</p>
+          <p className="text-neutral-500 text-sm">📍 Greater Noida, India</p>
         </div>
 
         {/* Social links */}

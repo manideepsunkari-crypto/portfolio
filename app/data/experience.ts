@@ -1,9 +1,13 @@
 export const ExperienceList = [
   {
-    company: "Noida International University",
-    role: "B.Tech, Computer Science & Engineering (AI/ML)",
-    type: "Undergraduate",
-    location: "Greater Noida, Uttar Pradesh",
-    exp: "2023 - Jun 2027 (Expected)",
+    company: "Ethara AI",
+    role: "AI Data Operations & LLM Intern (Post LLM Intern)",
+    type: "Internship",
+    location: "",
+    exp: "Apr 2026 - May 2026",
+    highlights: [
+      "Executed AI data operations and post-training data evaluation for Large Language Models.",
+      "Conducted rigorous data quality checks and documentation for AI integration pipelines.",
+    ],
   },
 ];
