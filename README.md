@@ -12,7 +12,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000
+Open https://portfolio-sigma-one-8x86w3jffd.vercel.app/
 
 ## Editing your content
 All personal content lives in `app/data/*.ts` — no need to touch components:
@@ -34,4 +34,4 @@ All personal content lives in `app/data/*.ts` — no need to touch components:
 Easiest path is [Vercel](https://vercel.com/new) — import this repo/folder and it deploys with zero config.
 
 ## Credit
-Original design & engineering: [github.com/iamsrikanthnani/srikanthnani.com](https://github.com/iamsrikanthnani/srikanthnani.com)
+Original design & engineering: [github.com/iamsrikanthnani/srikanthnani.com]
