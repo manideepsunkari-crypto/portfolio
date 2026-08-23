@@ -1,8 +1,6 @@
 # Manideep Sunkari — Portfolio
 
-Personal portfolio for **Manideep Sunkari**, AI Engineer / final-year B.Tech CSE (AI/ML) student,
-built on top of the layout, animations and interactions from
-[Srikanth Nani's portfolio](https://github.com/iamsrikanthnani/srikanthnani.com) (used with attribution — see LICENSE).
+Personal portfolio for **Manideep Sunkari**, AI Engineer / final-year B.Tech CSE (AI/ML) student.
 
 ## Stack
 Next.js 14 (App Router) · TypeScript · Tailwind CSS · Framer Motion · GSAP · Locomotive Scroll
