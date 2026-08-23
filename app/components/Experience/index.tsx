@@ -21,7 +21,7 @@ const Experience = () => {
   return (
     <div className="flex flex-col items-center about-main w-screen bg-[#121212] px-8 sm:px-8 lg:px-36 py-16">
       <h2 className="place-self-start text-md sm:text-md lg:text-2xl bg-clip-text text-transparent bg-gradient-to-b from-green-400 to-blue-500 pointer-events-none pb-4">
-        Education👇
+        Experience👇
       </h2>
 
       {ExperienceList.map((item, index) => (
