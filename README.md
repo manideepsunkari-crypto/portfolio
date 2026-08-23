@@ -1,8 +1,6 @@
 # Manideep Sunkari — Portfolio
 
-Personal portfolio for **Manideep Sunkari**, AI Engineer / final-year B.Tech CSE (AI/ML) student,
-built on top of the layout, animations and interactions from
-[Srikanth Nani's portfolio](https://github.com/iamsrikanthnani/srikanthnani.com) (used with attribution — see LICENSE).
+Personal portfolio for **Manideep Sunkari**, AI Engineer / final-year B.Tech CSE (AI/ML) student.
 
 ## Stack
 Next.js 14 (App Router) · TypeScript · Tailwind CSS · Framer Motion · GSAP · Locomotive Scroll
@@ -14,7 +12,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000
+Open https://portfolio-sigma-one-8x86w3jffd.vercel.app/
 
 ## Editing your content
 All personal content lives in `app/data/*.ts` — no need to touch components:
@@ -36,4 +34,4 @@ All personal content lives in `app/data/*.ts` — no need to touch components:
 Easiest path is [Vercel](https://vercel.com/new) — import this repo/folder and it deploys with zero config.
 
 ## Credit
-Original design & engineering: [github.com/iamsrikanthnani/srikanthnani.com](https://github.com/iamsrikanthnani/srikanthnani.com)
+Original design & engineering: [github.com/iamsrikanthnani/srikanthnani.com]
