@@ -8,6 +8,6 @@ export const CertificationsList = [
     name: "AI Technical Trainee",
     description:
       "Samsung Innovation Campus — Selected for an intensive technical training program focusing on applied artificial intelligence and data-driven systems.",
-    img: "/img/certs/samsung-innovation-campus.jpg",
+    img: "/img/samsung-innovation-campus.jpg",
   },
 ];
