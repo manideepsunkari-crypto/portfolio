@@ -13,7 +13,7 @@ const comfortaa = Comfortaa({
 });
 
 // TODO: replace with your final deployed URL once you have one (e.g. https://manideepsunkari.vercel.app)
-const SITE_URL = "https://manideepsunkari.vercel.app";
+const SITE_URL = "https://portfolio-sigma-one-8x86w3jffd.vercel.app";
 
 // SEO
 export const metadata: Metadata = {

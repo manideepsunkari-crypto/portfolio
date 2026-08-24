@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://manideepsunkari.vercel.app/sitemap.xml",
+    sitemap: "https://portfolio-sigma-one-8x86w3jffd.vercel.app/sitemap.xml",
   };
 }
