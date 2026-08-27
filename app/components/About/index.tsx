@@ -17,7 +17,7 @@ Add/change/delete data:
 Usage Example:
 <About />
 
-Author: github.com/iamsrikanthnani
+Author: Author: github.com/manideepsunkari-crypto
 */
 "use client";
 import { useRef, useEffect } from "react";

@@ -7,7 +7,7 @@ Add/change/delete contact:
 Usage Example:
 <Contact />
 
-Author: github.com/iamsrikanthnani
+Author: github.com/manideepsunkari-crypto
 */
 "use client";
 import { useRef } from "react";

@@ -100,4 +100,7 @@ body {
   border-radius: 25px;
   pointer-events: none;
   z-index: 9999;
+  img[src*="flask.svg"] {
+    filter: invert(1) brightness(2);
+  }
 }
